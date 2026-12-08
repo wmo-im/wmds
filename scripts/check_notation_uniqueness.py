@@ -3,7 +3,8 @@
 Check uniqueness of WMDR code-table notations.
 
 Checks:
-1. Every CSV code table under tables that has a "notation" column:
+1. Every CSV code table under tables that has a "notation" column
+   (registry CSV exports name it "skos:notation"):
    notation values must be unique within the file.
 2. Every published WMDR register listed in tables/wmdr-tables.csv:
    notation values must be unique within the register.
@@ -27,6 +28,7 @@ from __future__ import annotations
 import argparse
 import csv
 import io
+import re
 import sys
 import time
 import unicodedata
@@ -97,12 +99,43 @@ def normalize_notation(value: str) -> str:
     return unicodedata.normalize("NFC", value.strip())
 
 
+# Header names accepted for the notation column (compared case-insensitively).
+# Repository CSVs use "notation"; codes.wmo.int CSV exports use "skos:notation".
+NOTATION_HEADERS = (
+    "notation",
+    "skos:notation",
+    "<http://www.w3.org/2004/02/skos/core#notation>",
+    "http://www.w3.org/2004/02/skos/core#notation",
+)
+
+# Registry CSV values are serialized as RDF literals, e.g. '39', '39'@en or
+# '39'^^xsd:string. Capture the lexical form only.
+_RDF_LITERAL = re.compile(r"^'(.*)'(?:@[A-Za-z0-9-]+|\^\^\S+)?$", re.DOTALL)
+
+
+def unwrap_rdf_literal(value: str) -> str:
+    match = _RDF_LITERAL.match(value.strip())
+    # A bare '' is a real notation (unit "second (angle)"), not an empty literal.
+    if not match or not match.group(1):
+        return value
+    return match.group(1).replace("\\'", "'")
+
+
+def find_notation_index(header: Sequence[str]) -> int | None:
+    normalized = [cell.strip().lower() for cell in header]
+    for name in NOTATION_HEADERS:
+        if name in normalized:
+            return normalized.index(name)
+    return None
+
+
 def read_csv_occurrences(
     text: str,
     *,
     table_id: str,
     source_name: str,
     require_notation_column: bool,
+    rdf_literals: bool = False,
 ) -> SourceResult | None:
     """Parse a CSV document and return notation occurrences.
 
@@ -125,18 +158,20 @@ def read_csv_occurrences(
             )
         return None
 
-    normalized_headers = [cell.strip().lower() for cell in header]
-    if "notation" not in normalized_headers:
+    notation_index = find_notation_index(header)
+    if notation_index is None:
         if require_notation_column:
             return SourceResult(
                 table_id=table_id,
                 source_name=source_name,
                 occurrences=[],
-                errors=[f"{source_name}: required 'notation' column is missing"],
+                errors=[
+                    f"{source_name}: required notation column is missing "
+                    f"(expected one of: {', '.join(NOTATION_HEADERS)})"
+                ],
             )
         return None
 
-    notation_index = normalized_headers.index("notation")
     occurrences: list[Occurrence] = []
 
     for row_number, row in enumerate(reader, start=2):
@@ -148,7 +183,10 @@ def read_csv_occurrences(
             )
             continue
 
-        notation = normalize_notation(row[notation_index])
+        raw = row[notation_index]
+        if rdf_literals:
+            raw = unwrap_rdf_literal(raw)
+        notation = normalize_notation(raw)
         if not notation:
             errors.append(f"{source_name}:{row_number}: notation is empty")
             continue
@@ -266,7 +304,11 @@ def registry_csv_url(register_url: str) -> str:
     """Return the registry's plain CSV endpoint for valid entries."""
     parsed = urllib.parse.urlsplit(register_url)
     scheme = "https" if parsed.scheme in {"http", "https"} else parsed.scheme
-    query = urllib.parse.urlencode({"_format": "csv", "status": "valid"})
+    # Without _view=with_metadata the registry returns an empty CSV body for
+    # most registers.
+    query = urllib.parse.urlencode(
+        {"_format": "csv", "_view": "with_metadata", "status": "valid"}
+    )
     return urllib.parse.urlunsplit(
         (scheme, parsed.netloc, parsed.path.rstrip("/"), query, "")
     )
@@ -276,7 +318,9 @@ def fetch_text(url: str, *, timeout: float, retries: int) -> str:
     request = urllib.request.Request(
         url,
         headers={
-            "Accept": "text/csv",
+            # The registry selects CSV via ?_format=csv. Sending
+            # "Accept: text/csv" makes it return 404 for many registers.
+            "Accept": "*/*",
             "User-Agent": USER_AGENT,
         },
     )
@@ -326,6 +370,7 @@ def fetch_registry(
         table_id=register.table_id,
         source_name=source_name,
         require_notation_column=True,
+        rdf_literals=True,
     )
     assert result is not None
     return result
