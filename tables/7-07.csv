@@ -57,6 +57,8 @@ FM-88-satob,FM 88 - SATOB,"Report of satellite observations of wind, surface tem
 FM-92-grib,FM 92 - GRIB,"Processed data in the form of grid-point values expressed in binary form. Manual on Codes (WMO-No. 306), Volume I.2. (https://library.wmo.int/idurl/4/35625)"
 FM-94-bufr,FM 94 - BUFR,"Binary Universal Form for the Representation of meteorological data. Manual on Codes (WMO-No. 306), Volume I.2. (https://library.wmo.int/idurl/4/35625)"
 FM-95-crex,FM 95 - CREX,"Character form for the representation and exchange of data. Manual on Codes (WMO-No. 306), Volume I.2. (https://library.wmo.int/idurl/4/35625)"
+FM-301-2022,FM-301-2022 - WMO-CF Radial,"Profile of CF Conventions for the representation of weather radar and lidar data in the native instrument-centric polar coordinates."
+FM 302-2022,FM 302-2022 WMO-CF MARINE TRAJECTORY,"Profile of CF Conventions for the reporting of meteorological and/or oceanographic observations along one or more trajectories, including both at or near the ocean surface and at depth, from a single platform."
 hdf4,HDF4,"Hierarchical Data Format (HDF) is a set of file formats (HDF4, HDF5) designed to store and organize large amounts of data."
 hdf5,HDF5,"Hierarchical Data Format (HDF) is a set of file formats (HDF4, HDF5) designed to store and organize large amounts of data."
 nasaAmes,NASA AMES,The NASA AMES format is a set of nine ASCII-based file formats that comply with an overall common structure but make provision of different features adapted to various cases. It consists of a header and a data part.
