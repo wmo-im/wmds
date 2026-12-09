@@ -1,0 +1,8 @@
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> . 
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> . 
+
+<FM 302-2022> a skos:Concept ;
+	rdfs:label "FM 302-2022 WMO-CF MARINE TRAJECTORY" ;
+	skos:notation "FM 302-2022" ;
+	dct:description "Profile of CF Conventions for the reporting of meteorological and/or oceanographic observations along one or more trajectories, including both at or near the ocean surface and at depth, from a single platform."@en	.

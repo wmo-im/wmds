@@ -1,0 +1,8 @@
+@prefix skos:  <http://www.w3.org/2004/02/skos/core#> . 
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> . 
+
+<FM-301-2022> a skos:Concept ;
+	rdfs:label "FM-301-2022 - WMO-CF Radial" ;
+	skos:notation "FM-301-2022" ;
+	dct:description "Profile of CF Conventions for the representation of weather radar and lidar data in the native instrument-centric polar coordinates."@en	.
