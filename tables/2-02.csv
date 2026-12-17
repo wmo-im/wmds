@@ -14,26 +14,37 @@ AlaskaLTERGlider,\Co-sponsored\GOOS\OceanGliders\NSF Northern Gulf of Alaska Lon
 AlseamarGlider,\Co-sponsored\GOOS\OceanGliders\Alseamar scientific glider program,Alseamar scientific glider program,Open Glider program of the French Manufacturer Alseamar
 AlterECOGlider,\Co-sponsored\GOOS\OceanGliders\Alter_Eco glider program,Alter_Eco glider program,An Alternative Framework to Assess Marine Ecosystem Functioning in Shelf Seas
 AMDAR,\WIGOS\GOS\GOS Other elements\ABOS\AMDAR,AMDAR,Aircraft Meteorological DAta Relay
+AniBOSATN,\Co-sponsored\GOOS\AniBOS\AniBOSATN,AniBOS ATN,USA AniBOS program led by U.S. Animal Telemetry Network 
+AniBOSFrance,\Co-sponsored\GOOS\AniBOS\AniBOSFrance,AniBOS France,French program for Oceanographic data collected by Antarctic Seals
+AniBOSIMOS,\Co-sponsored\GOOS\AniBOS\AniBOSIMOS,AniBOS IMOS,Australian contribution to the AniBOS program lead by the Integrated Marine Observing System
+AniBOSJapan,\Co-sponsored\GOOS\AniBOS\AniBOSJapan,AniBOS Japan,Japanese contribution to the AniBOS Tag operated by University of Tokyo
+AniBOSOTN,\Co-sponsored\GOOS\AniBOS\AniBOSOTN,AniBOS OTN,The Ocean Tracking Network is the Canadian contribution to AniBOS Network
+AniBOSSMRU,\Co-sponsored\GOOS\AniBOS\AniBOSSMRU,AniBOS SMRU,The Sea Mammal Research Unit is manufacturing the Animal Borne Ocean Sensor feeding the AniBOS national programs
 AOML,\Co-sponsored\GOOS\DBCP\AOML,AOML,NA
 AOMLeSurfmar,\Co-sponsored\GOOS\DBCP\AOML-E-SURFMAR,AOML-E-SURFMAR,NA
 AOMLGlider,\Co-sponsored\GOOS\OceanGliders\AOML Glider Program,AOML Glider Program,AOML Glider program is part of the CARICOOS Network
 AOMLHurricaneALAMOFloats,\Co-sponsored\GOOS\Argo\AOML Hurricane ALAMO Floats,AOML Hurricane ALAMO Floats,Hurricane float programme
 AOMLMFDB,\Co-sponsored\GOOS\DBCP\AOML-MF DB,AOML-MF DB,NA
 AOOSGlider,\Co-sponsored\GOOS\OceanGliders\AOOS Gliders,AOOS Gliders,AOOS glider is the glider program of the Alaska Ocean Observing System part of IOOS program.
+AOOSMB,\Co-sponsored\GOOS\MBN\AOOSMB,AOOS MB,Alaska Ocean Observing System
 APLUW,\Co-sponsored\GOOS\DBCP\APL-UW,APL-UW,NA
 argoArgentina,\Co-sponsored\GOOS\Argo\ARGO ARGENTINA,ARGO ARGENTINA,ARGO ARGENTINA
 argoAustralia,\Co-sponsored\GOOS\Argo\ARGO AUSTRALIA,ARGO AUSTRALIA,ARGO AUSTRALIA
 argoAustraliaEq,\Co-sponsored\GOOS\Argo\ARGO AUSTRALIA EQ.,ARGO AUSTRALIA EQ.,ARGO AUSTRALIA EQ.
 argoAWI,\Co-sponsored\GOOS\Argo\ARGO AWI,ARGO AWI,ARGO AWI
 argoBGCAOML,\Co-sponsored\GOOS\Argo\ArgoBGCAOML,"Argo BGC, AOML",NOAA/AOML Argo BGC float program
+argoBGCChina,\Co-sponsored\GOOS\Argo\argoBGCChina,Argo BGC CHINA,Chinese Argo BGC program led by CSIO
 argoBrazil,\Co-sponsored\GOOS\Argo\ARGO BRAZIL,ARGO BRAZIL,ARGO BRAZIL
 argoBrazilNavy,\Co-sponsored\GOOS\Argo\ARGO BRAZIL NAVY,ARGO BRAZIL NAVY,ARGO BRAZIL NAVY
 argoBSH,\Co-sponsored\GOOS\Argo\ARGO BSH,ARGO BSH,ARGO BSH
 argoCanada,\Co-sponsored\GOOS\Argo\ARGO CANADA,ARGO CANADA,ARGO CANADA
+argoCanadaDalhousieUniversity,\Co-sponsored\GOOS\Argo\argoCanadaDalhousieUniversity,Argo CANADA Dalhousie University,Canadian Argo program led by Dalhousie University and Memorial University of Newfoundland
 argoCanadaEq,\Co-sponsored\GOOS\Argo\Argo CANADA eq.,Argo CANADA eq.,Canadian Argo equivalent program
+argoCanadaONC,\Co-sponsored\GOOS\Argo\argoCanadaONC,Argo CANADA ONC,Canadian Argo program led by Ocean Networks Canada
 argoChile,\Co-sponsored\GOOS\Argo\ARGO CHILE,ARGO CHILE,ARGO CHILE
 argoChina,\Co-sponsored\GOOS\Argo\ARGO CHINA,ARGO CHINA,ARGO CHINA
 argoChinaSOA,\Co-sponsored\GOOS\Argo\ARGO CHINA SOA,ARGO CHINA SOA,ARGO CHINA SOA
+argoColombia,\Co-sponsored\GOOS\Argo\argoColombia,Argo COLOMBIA,Contribution to Argo from Colombia
 argoCostaRica,\Co-sponsored\GOOS\Argo\ARGO COSTA RICA,ARGO COSTA RICA,ARGO COSTA RICA
 argoDeepChina,\Co-sponsored\GOOS\Argo\ArgodeepChina,"Argo Deep, CHINA","Deep Argo program led by QNLM (Qingdao pilot National Laboratory for Marine science and technology), China."
 argoDenmark,\Co-sponsored\GOOS\Argo\ARGO DENMARK,ARGO DENMARK,ARGO DENMARK
@@ -44,6 +55,7 @@ argoEqBSH,\Co-sponsored\GOOS\Argo\ARGO EQ. BSH,ARGO EQ. BSH,ARGO EQ. BSH
 argoEqChina,\Co-sponsored\GOOS\Argo\ARGO EQ. CHINA,ARGO EQ. CHINA,ARGO EQ. CHINA
 argoEqESPOMZ,\Co-sponsored\GOOS\Argo\ARGO EQ. ESP-OMZ,ARGO EQ. ESP-OMZ,ARGO EQ. ESP-OMZ
 argoEqFERHRI,\Co-sponsored\GOOS\Argo\ARGO EQ. FERHRI,ARGO EQ. FERHRI,ARGO EQ. FERHRI
+argoEqFrance,\Co-sponsored\GOOS\Argo\argoEqFrance,Argo eq FRANCE,Equivalent Argo program operated by France
 argoEqFSU,\Co-sponsored\GOOS\Argo\ARGO EQ. FSU,ARGO EQ. FSU,ARGO EQ. FSU
 argoEqHNFRI,\Co-sponsored\GOOS\Argo\ARGO EQ. HNFRI,ARGO EQ. HNFRI,ARGO EQ. HNFRI
 argoEqIFM,\Co-sponsored\GOOS\Argo\ARGO EQ. IFM,ARGO EQ. IFM,ARGO EQ. IFM
@@ -79,12 +91,15 @@ argoGOBGCWHOI,"\Co-sponsored\GOOS\Argo\Argo GO-BGC, WHOI","Argo GO-BGC, WHOI",Wo
 argoGOMBoemEq,\Co-sponsored\GOOS\Argo\Argo GOM-BOEM eq.,Argo GOM-BOEM eq.,Gulf of Mexico US Argo research program
 argoGreece,\Co-sponsored\GOOS\Argo\ARGO GREECE,ARGO GREECE,ARGO GREECE
 argoHUEq,\Co-sponsored\GOOS\Argo\Argo eq. HU,Argo eq. HU,Hokkaido University contribution to Argo
+argoICBM,\Co-sponsored\GOOS\Argo\argoICBM,Argo ICBM,German Argo program led by the University of Oldenburg
 argoIFMGeomar,\Co-sponsored\GOOS\Argo\ARGO IFM-GEOMAR,ARGO IFM-GEOMAR,ARGO IFM-GEOMAR
 argoIndia,\Co-sponsored\GOOS\Argo\ARGO INDIA,ARGO INDIA,ARGO INDIA
 argoIndonesia,\Co-sponsored\GOOS\Argo\Argo INDONESIA,Argo INDONESIA,Indonesian Argo program
+argoIOW,\Co-sponsored\GOOS\Argo\argoIOW,Argo IOW,German Argo program led by the Leibniz Institute for Baltic Sea Research
 argoIreland,\Co-sponsored\GOOS\Argo\ARGO IRELAND,ARGO IRELAND,ARGO IRELAND
 argoItaly,\Co-sponsored\GOOS\Argo\ARGO ITALY,ARGO ITALY,ARGO ITALY
 argoJamstec,\Co-sponsored\GOOS\Argo\ARGO JAMSTEC,ARGO JAMSTEC,ARGO JAMSTEC
+argoJapan,\Co-sponsored\GOOS\Argo\argoJapan,Argo JAPAN,Equivalent Argo program for Japan
 argoJMA,\Co-sponsored\GOOS\Argo\ARGO JMA,ARGO JMA,ARGO JMA
 argoKenya,\Co-sponsored\GOOS\Argo\ARGO KENYA,ARGO KENYA,ARGO KENYA
 argoKiost,\Co-sponsored\GOOS\Argo\ARGO KIOST,ARGO KIOST,ARGO KIOST
@@ -103,6 +118,7 @@ argoPMEL,\Co-sponsored\GOOS\Argo\ARGO PMEL,ARGO PMEL,ARGO PMEL
 argoPoland,\Co-sponsored\GOOS\Argo\ARGO POLAND,ARGO POLAND,ARGO POLAND
 argoPortugal,\Co-sponsored\GOOS\Argo\ArgoPortugal,Argo Portugal,Argo float deployment and scientific program in Portugal
 argoRussia,\Co-sponsored\GOOS\Argo\ARGO RUSSIA,ARGO RUSSIA,ARGO RUSSIA
+ARGOS3PPDB,\Co-sponsored\GOOS\GDA\ARGOS3PPDB,ARGOS3-PP DB,DBCP ARGOS 3 PILOT PROGRAM
 argoSaudiArabia,\Co-sponsored\GOOS\Argo\ARGO SAUDI ARABIA,ARGO SAUDI ARABIA,ARGO SAUDI ARABIA
 argoSIO,\Co-sponsored\GOOS\Argo\ARGO SIO,ARGO SIO,ARGO SIO
 argoSIOEqASIRI,\Co-sponsored\GOOS\Argo\ARGO SIO EQ (ASIRI),ARGO SIO EQ (ASIRI),ARGO SIO EQ (ASIRI)
@@ -117,6 +133,8 @@ argoTWREng,\Co-sponsored\GOOS\Argo\ARGO TWR ENGINEERING,ARGO TWR ENGINEERING,ARG
 argoUK,\Co-sponsored\GOOS\Argo\ARGO UK,ARGO UK,ARGO UK
 argoUKBIO,\Co-sponsored\GOOS\Argo\ARGO UK BIO,ARGO UK BIO,ARGO UK BIO
 argoUKEq,\Co-sponsored\GOOS\Argo\ARGO UK EQ.,ARGO UK EQ.,ARGO UK EQ.
+argoUkraine,\Co-sponsored\GOOS\Argo\argoUkraine,Argo UKRAINE,Ukrainian Argo program led by the National Antarctic Scientific Center of Ukraine
+argoUSSupplemental,\Co-sponsored\GOOS\Argo\argoUSSupplemental,Argo US supplemental,Supplementary Argo contribution from USA
 argoUW,\Co-sponsored\GOOS\Argo\ARGO UW,ARGO UW,ARGO UW
 argoUWAplEq,\Co-sponsored\GOOS\Argo\ARGO UW-APL EQ.,ARGO UW-APL EQ.,ARGO UW-APL EQ.
 argoUWEq,\Co-sponsored\GOOS\Argo\ARGO UW EQ.,ARGO UW EQ.,ARGO UW EQ.
@@ -140,13 +158,21 @@ ASAPUS,\Co-sponsored\GOOS\SOT\ASAP\ASAP-US,ASAP-US,US ASAP program led by NOAA
 ASAPZA,\Co-sponsored\GOOS\SOT\ASAP\ASAP-ZA,ASAP-ZA,South African ASAP program
 ASOGlider,\Co-sponsored\GOOS\OceanGliders\Adriatic Sea Observatory,Adriatic Sea Observatory,Repeated section in the Adriatic water transformation region
 AtlantOSH2020,\Co-sponsored\GOOS\Argo\AtlantOS_H2020,AtlantOS_H2020,Atlantic Ocean Observing System Horizon 2020 Argo project
+AUSDepOfTransportMB,\Co-sponsored\GOOS\MBN\AUSDepOfTransportMB,AUS Dep of Transport MB,"Western Australia, Department of Transport"
+AUSManlyHydraulicsLabMB,\Co-sponsored\GOOS\MBN\AUSManlyHydraulicsLabMB,AUS Manly Hydraulics Lab MB,AUS Manly Hydraulics Lab
+AUSQueenslandGovMB,\Co-sponsored\GOOS\MBN\AUSQueenslandGovMB,AUS Queensland Gov MB,Queensland Government Coastal Impacts Unit - Australia
 AWIDB,\Co-sponsored\GOOS\DBCP\AWI-DB,AWI-DB,Alfred Wagner Institute Drifter Buoy program
+AZTIGlider,\Co-sponsored\GOOS\OceanGliders\AZTIGlider,AZTI glider program,Glider program of AZTI contributing to the observatory of the Bay of Biscay (ebegi) and the EuskOOS observatory
+BailongMB,\Co-sponsored\GOOS\MBN\BailongMB,Bailong MB,"Tropical Moored buoy operated by First Institute of Oceanography, Ministry of Natural Resources (MNR) of China. Data communication through GTS by China Meteorological Administration (CMA)"
 bioargoUMaine,\Co-sponsored\GOOS\Argo\BioArgo UMaine,BioArgo UMaine,BGC Argo contribution from University of Maine
 BOMDB,\Co-sponsored\GOOS\DBCP\BOM DB,BOM DB,Bureau of Meteorology (BOM) Drifting Buoy program
 BOMMB,\Co-sponsored\GOOS\DBCP\BOM MB,BOM MB,Bureau of Meteorology (BOM) Moored Buoy
 BOMTSU,\Co-sponsored\GOOS\DBCP\BOM-TSU,BOM-TSU,Bureau of Meteorology (BOM) Tsunameter Buoy
 BPINC,\Co-sponsored\GOOS\DBCP\BP INC,BP INC,NA
+BrazilDB,\Co-sponsored\GOOS\GDA\BrazilDB,Brazil DB,Brazilian drifting buoy program
+BrazilMARINHAMB,\Co-sponsored\GOOS\MBN\BrazilMARINHAMB,MB BRAZIL MARINHA,Brazilian Navy Moored Buoys - Project called REMObs developed in partnership with PETROBRAS
 brazilPNBOIAINPE,\Co-sponsored\GOOS\DBCP\BRAZIL PNBOIA-INPE,BRAZIL PNBOIA-INPE,Programa Nacional de Boias (PNBOIA) is the brazilian contribution to the Global Ocean Observation System (GOOS). Instituto Nacional de Pesquisas Espacias (INPE)
+BSBPDB,\Co-sponsored\GOOS\GDA\BSBPDB,BSBP DB,Black Sea Buoy Programme (BSBP)
 BSHDWDfixed,\Co-sponsored\GOOS\DBCP\BSH-DWD-FIXED,BSH-DWD-FIXED,NA
 BSHDWDMB,\Co-sponsored\GOOS\DBCP\BSH-DWD-MB,BSH-DWD-MB,NA
 BSHMB,\Co-sponsored\GOOS\DBCP\BSH-MB,BSH-MB,NA
@@ -156,15 +182,22 @@ C3S,\Co-sponsored\GCOS\TBD\Copernicus Climate Change Service-C3S,Copernicus Clim
 CANDHIS,\Co-sponsored\GOOS\DBCP\CANDHIS,CANDHIS,CANDHIS Wave buoys (CETMEF/Meteo France - (Centre d'Archivage National de Données de Houle In-Situ))
 CAPMoN,\WIGOS\GAW\GAW Other elements\CAPMoN,CAPMoN,Canadian Air and Precipitation Monitoring Network
 CARICOOS,\Co-sponsored\GOOS\DBCP\CARICOOS,CARICOOS,CarICOOS is the observing arm of the Caribbean Regional Association for Integrated Coastal Ocean Observing (CaRA)
+CARICOOSGlider,\Co-sponsored\GOOS\OceanGliders\CARICOOSGlider,CARICOOS glider program,CARICOOS deploys underwater gliders during the Atlantic hurricane season to support efforts aimed at improving tropical cyclone intensification forecasts. 
 CARIOCA,\Co-sponsored\GOOS\DBCP\CARIOCA,CARIOCA,CARIOCA SOUTHERN OCEAN
 CASTNET,\WIGOS\GAW\GAW Contributing networks\CASTNET,CASTNET,Clean Air Status and Trends Network
 CDIP,\Co-sponsored\GOOS\DBCP\CDIP,CDIP,Coastal Data Information Program (CDIP)
+CEFREMGlider,\Co-sponsored\GOOS\OceanGliders\CEFREMGlider,CEFREM glider program,"Glider program of the CEFREM, University of Perpignan, France"
 ceilometers,\WIGOS\GOS\GOS Other elements\Ceilometers,Ceilometers,Elastic lidar (ceilometer) networks
+CeNCOOSGlider,\Co-sponsored\GOOS\OceanGliders\CeNCOOSGlider,Central and Northern California Ocean Observing System glider program,CeNCOOS glider program is the glider component of the Central and Northern California Ocean Observing System
 centennialObservingstations,,Centennial Observing Stations,"Long-term meteorological observations are unique sources of past information about atmospheric parameters, thus are references for climate variability and change assessments. To highlight this importance, WMO has a mechanism to recognize centennial observing stations. By so doing, the Organization promotes sustainable observational standards and best practices that facilitate the generation of high-quality time series data."
 CEOASGlider,\Co-sponsored\GOOS\OceanGliders\CEOAS glider program,CEOAS glider program,"College of Earth, Ocean, and Atmospheric Sciences glider program contribute to the CeNCOOS is the Central and Northern California Ocean Observing System."
+CEOTRDalhousieUniversityGlider,\Co-sponsored\GOOS\OceanGliders\CEOTRDalhousieUniversityGlider,"CEOTR, Dalhousie Unversity Glider program",Coastal Environmental Observation Technology and Research glider program operated by Dalhousie University glider group
 Challenger,\Co-sponsored\GOOS\OceanGliders\Challenger,Challenger,The Silbo Challenger mission is a partnership between industry and academia.
+CICESEMB,\Co-sponsored\GOOS\MBN\CICESEMB,CICESE-MB,CICESE operating national moored buoys
 CIS-LiNet,\WIGOS\GAW\GAW Other elements\CIS-LiNet,CIS-LiNet,Atmosphere aerosol and ozone monitoring in CIS regions through lidar stations network
 CLN,\WIGOS\GAW\GAW Other elements\CLN,CLN,The NOAA Cooperative Remote Sensing Science and Technology (CREST) Lidar network
+CMCCGlider,\Co-sponsored\GOOS\OceanGliders\CMCCGlider,CMCC Glider Program,"The CMCC Gliders Program is dedicated to the observation and monitoring of physical, biogeochemical, and biological processes in the oceans."
+CNRJERICOGlider,\Co-sponsored\GOOS\OceanGliders\CNRJERICOGlider,CNR JERICO Glider Program,"Glider program operated by CNR in Lerici (Ligury, Italy) in the context of JERICO RI"
 colombiaTSU,\Co-sponsored\GOOS\DBCP\COLOMBIA-TSU,COLOMBIA-TSU,Colombia Tsunameter buoy
 COMPSMB,\Co-sponsored\GOOS\DBCP\COMPS-MB,COMPS-MB,Owned and maintained by COMPS (University of South Florida) Offshore Buoy
 copernicusHRSSTFRM,\Co-sponsored\GOOS\DBCP\COPERNICUS-HRSST-FRM,COPERNICUS-HRSST-FRM,COPERNICUS High Resolution SST Framework
@@ -190,6 +223,7 @@ coriolisSpice,\Co-sponsored\GOOS\Argo\CORIOLIS-SPICE,CORIOLIS-SPICE,NA
 coriolisTrack,\Co-sponsored\GOOS\Argo\CORIOLIS-TRACK,CORIOLIS-TRACK,NA
 CORMPNC,\Co-sponsored\GOOS\DBCP\CORMP-NC,CORMP-NC,Coastal Ocean Research and Monitoring Program -NC
 COSYNA,\Co-sponsored\GOOS\OceanGliders\Coastal Observing System for Northern and Arctic Seas,Coastal Observing System for Northern and Arctic Seas,German multi-platform Observatory of the Northern and Arctic Sea
+CRRELDB,\Co-sponsored\GOOS\GDA\CRRELDB,CRREL DB,"CRREL-Dartmouth Mass Balance Buoy Program, Arctic "
 CSIMB,\Co-sponsored\GOOS\DBCP\CSI-MB,CSI-MB,"Owned and maintained by UNC Coastal Studies Institute, Data provided by Scripps Institution of Oceanography"
 CTBTO,\WIGOS\GOS\GOS Contributing networks\CTBTO,CTBTO,Comprehensive Nuclear-Test Ban Treaty Organization International Monitoring System Network monitoring station
 CW3ECDWR,\Co-sponsored\GOOS\DBCP\CW3ECDWR,CW3E-CDWR,Center for Western Weather and Water Extremes - California Department of Water Resources
@@ -198,17 +232,20 @@ DBCPothers,\Co-sponsored\GOOS\DBCP\DBCP others,DBCP others,NA
 DEKOSIM,\Co-sponsored\GOOS\Argo\DEKOSIM,DEKOSIM,DEKOSIM is an interdisciplinary research project funded by the Turkish Ministry of Development
 DFODB,\Co-sponsored\GOOS\DBCP\DFO DB,DFO DB,Department of Fisheries and Oceans Drifter Buoys
 DFOGlider,\Co-sponsored\GOOS\OceanGliders\Department of Fisheries and Oceans Canada Glider Program,Department of Fisheries and Oceans Canada Glider Program,The Department of Fisheries and Oceans Canada Glider Program
+DFOMB,\Co-sponsored\GOOS\MBN\DFOMB,DFO MB,Fisheries and Oceans Canada Mooring Buoy
 DFOUSVs,\Co-sponsored\GOOS\DBCP\DFO USVs,DFO USVs,"Unmanned/Autonomous Surface Vehicles by DFO, Canada"
 DFOUVicGlider,\Co-sponsored\GOOS\OceanGliders\DFO/University of Victoria Glider program,DFO/University of Victoria Glider program,Glider program operated by University of Victoria in collaboration with DFO
 eAIMS,\Co-sponsored\GOOS\Argo\E-AIMS,E-AIMS,Euro-Argo Improvements for the GMES Marine Service
 EANET,\WIGOS\GAW\GAW Contributing networks\EANET,EANET,EANET
 EARLINET,\WIGOS\GAW\GAW Contributing networks\EARLINET,EARLINET,European Aerosol Research Lidar Network
 eASAP,\Co-sponsored\GOOS\SOT\ASAP\E-ASAP,E-ASAP,Eumetnet - Automated Shipboard Aerological Program
+EC3RDMB,\Co-sponsored\GOOS\MBN\EC3RDMB,EC-3RD-MB,Third Party Moored Buoys liaised by Environment and Climate Change Canada (EC)
 ECDB,\Co-sponsored\GOOS\DBCP\EC DB,EC DB,Canada Drifting Buoys
 ECIABP,\Co-sponsored\GOOS\DBCP\EC-IABP,EC-IABP,International Arctic Buoy Program
 ECMB,\Co-sponsored\GOOS\DBCP\EC MB,EC MB,Canadian Moored Buoy Programme (MSC)
 EEAGlider,\Co-sponsored\GOOS\OceanGliders\Extended Ellett Array,Extended Ellett Array,"The Ellett Array uses moorings, gliders and ship-based hydrography to observe the warm-water pathways of the AMOC, located in the Rockall Trough and the Hatton-Rockall Basin."
 EMEP,\WIGOS\GAW\GAW Other elements\EMEP,EMEP,European Monitoring and Evaluation Programme
+ESTOCEMSO,\Co-sponsored\GOOS\OceanSITES\ESTOCEMSO,ESTOC - EMSO_Canarias and ESTOC - ICOS,"ESTOC is a long-term ocean observatory in the subtropical North Atlantic, providing multidisciplinary observations for EMSO ERIC and marine carbon observations for ICOS ERIC"
 eSurfmar,\Co-sponsored\GOOS\DBCP\E-SURFMAR,E-SURFMAR,EUMETNET Composite Observing System (EUCOS)Surface Marine Programme
 eSurfmarGDP,\Co-sponsored\GOOS\DBCP\GDP-E-SURFMAR,E-SURFMAR GDP,Global Drifter Program drifters with E-SURFMAR barometer upgrades
 eSurfmarIrishIMI,\Co-sponsored\GOOS\DBCP\E-SURFMAR-IRISH IMI,E-SURFMAR-IRISH IMI,EUMETNET Composite Observing System (EUCOS)Surface Marine Programme and IRISH MARINE INSTITUTE (EUROPEAN CONTRIBUTION)
@@ -221,7 +258,27 @@ euroSeaArgo,\Co-sponsored\GOOS\Argo\EuroSea Argo,EuroSea Argo,Argo part of the E
 EurositesPlanier,\Co-sponsored\GOOS\DBCP\EUROSITES PLANIER,EUROSITES PLANIER,NA
 FERHRITSU,\Co-sponsored\GOOS\DBCP\FERHRI-TSU,FERHRI-TSU,Far Eastern Regional Hydrometeorological Research Institute Tsunameter Buoys
 FMIGlider,\Co-sponsored\GOOS\OceanGliders\FMI Glider Program,FMI Glider Program,Glider program operated by the Finish Institute of Meteorology. FMI operate gliders in the Baltic Sea.
+FMIMooredWaveBuoys,\Co-sponsored\GOOS\MBN\FMIMooredWaveBuoys,FMI Moored Wave Buoys,Moored Wave Buoys managed by the Finnish Meteorological Institute
 FranceGlider,\Co-sponsored\GOOS\OceanGliders\DTINSU international,DTINSU international,Sustained programme of non-repeated National and International deployment of the French Gliders Facility
+FVONAlaskaTrollersAssociation,\Co-sponsored\GOOS\FVON\FVONAlaskaTrollersAssociation,FVON-Alaska Trollers Association,Ocean Observing program supported by a fleet of fishing vessels from the Alaska Troller Association
+FVONBahamasHurricanePilot,\Co-sponsored\GOOS\FVON\FVONBahamasHurricanePilot,FVON-Bahamas Hurricane Pilot,Ocean Observation program by voluntary Bahamian fishing vessels in collaboration with The Bahamas Department of Meteorology and the Environmental Defense Fund
+FVONBajaCalifornia,\Co-sponsored\GOOS\FVON\FVONBajaCalifornia,FVON-Baja California,Fishing Vessel observation program in Baja California
+FVONBangladesh,\Co-sponsored\GOOS\FVON\FVONBangladesh,FVON-Bangladesh,Ocean Observing program operated by vessels in the area of Kuakata (Bangladesh)
+FVONCFRF,\Co-sponsored\GOOS\FVON\FVONCFRF,FVON-CFRF,USA contribution to the Fishing Vessel Observing Network led by the Commercial Fisheries Research Foundation
+FVONChile,\Co-sponsored\GOOS\FVON\FVONChile,FVON-Chile,The initiative works on enhancing ocean observations along the Chilean coast through deployment of cost-effective sensors in collaboration with fishers and other stakeholders
+FVONeMOLT,\Co-sponsored\GOOS\FVON\FVONeMOLT,FVON-eMOLT,USA contribution to the Fishing Vessel Observing Network led by the Gulf of Maine Lobster Foundation
+FVONFishSOOP,\Co-sponsored\GOOS\FVON\FVONFishSOOP,FVON - FishSOOP,"Australian program for Fishing Vessel Observing Network, operated by the Integrated Marine Observing System and University of New South Wales in Sydney"
+FVONMaineCoastFishermensAssociation,\Co-sponsored\GOOS\FVON\FVONMaineCoastFishermensAssociation,FVON-Maine Coast Fishermens Association,Ocean Observing program operated by vessels in the Maine Coast Fishermen Alliance
+FVONMangopare,\Co-sponsored\GOOS\FVON\FVONMangopare,FVON-Mangopare,New Zeland contribution to the Fishing Vessel Observing Network led by New Zeland Ocean Observing Program 
+FVONMOANA,\Co-sponsored\GOOS\FVON\FVONMOANA,FVON-MOANA,Fishing Vessels as Ships of Opportunity Program around New Zealand
+FVONNorthAtlanticArcFaroeIslands,\Co-sponsored\GOOS\FVON\FVONNorthAtlanticArcFaroeIslands,FVON-North Atlantic Arc-Faroe Islands,"An international Fishing Vessel Observing Network, pilot program intended to cross international lines and maximize impact for as wide a range of stakeholders as possible in the North Atlantic"
+FVONNorthAtlanticArcIceland,\Co-sponsored\GOOS\FVON\FVONNorthAtlanticArcIceland,FVON-North Atlantic Arc-Iceland,"An international Fishing Vessel Observing Network, pilot program intended to cross international lines and maximize impact for as wide a range of stakeholders as possible in the North Atlantic"
+FVONNorthAtlanticArcUnitedKingdom,\Co-sponsored\GOOS\FVON\FVONNorthAtlanticArcUnitedKingdom,FVON-North Atlantic Arc-United Kingdom,"An international Fishing Vessel Observing Network, pilot program intended to cross international lines and maximize impact for as wide a range of stakeholders as possible in the North Atlantic"
+FVONOceanObserveTZ,\Co-sponsored\GOOS\FVON\FVONOceanObserveTZ,FVON-OceanObserve-TZ,Tanzanian contribution to the Fishing Vessel Observing Network
+FVONOceanographyOnDeck,\Co-sponsored\GOOS\FVON\FVONOceanographyOnDeck,FVON-Oceanography On Deck,USA contribution to the Fishing Vessel Observing Network operated by Ocean Data Network
+FVONPI,\Co-sponsored\GOOS\FVON\FVONPI,FVON-PI,Fishing Vessels as Ships of Opportunity Program around the Western Central Pacific Ocean
+FVONPortugal,\Co-sponsored\GOOS\FVON\FVONPortugal,FVON-Portugal,"Portuguese contribution to the Fishing Vessel Observing Network, led by the Portuguese Institute for Sea and Atmosphere"
+FVONSOOS,\Co-sponsored\GOOS\FVON\FVONSOOS,FVON-SOOS,Fishing Vessels as Ships of Opportunity Program around the Southern Ocean
 GALION,\WIGOS\GAW\GALION,GALION,GAW Aerosol Lidar Observation Network
 GAWglobal,\WIGOS\GAW\GAW Global,GAW Global,Global GAW station
 GAWlocal,\WIGOS\GAW\GAW Local,GAW Local,Local GAW station
@@ -231,10 +288,12 @@ GBON,\WIGOS\GOS\GOS Surface networks\GBON,GBON,Global Basic Observing Network
 GCWaffiliated,\WIGOS\GCW\GCW affiliated station,GCW affiliated station,"A station of an GCW affiliated network measuring at least one cryospheric variable, contributing to GCW in addition to CryoNet and GCW contributing stations."
 GCWcontributing,\WIGOS\GCW\GCW Contributing station,GCW Contributing station,A GCW station which provides useful measurements of the cryosphere but does not meet all requirements for a CryoNet Station.
 GCWCryoNet,\WIGOS\GCW\GCW CryoNet station,GCW CryoNet station,"A GCW station measuring at least one variable of one cryosphere component, and meeting a set of defined requirements."
+GDAIndonesia,\Co-sponsored\GOOS\GDA\GDAIndonesia,GDA Indonesia,Indonesian contribution to Global Drifter Array (GDA)
 GDP,\Co-sponsored\GOOS\DBCP\GDP,Global Drifter Program (GDP),"The Global Drifter Program (GDP) operated by SIO's Lagrangian Drifter Laboratory (LDL), funded by NOAA, maintaining a global array."
 GDPMF,\Co-sponsored\GOOS\DBCP\GDP-MF,GDPMF,Global Drifter Program drifters with Meteo-France barometer upgrades
 GEOMARGlider,\Co-sponsored\GOOS\OceanGliders\GEOMAR Glider program,GEOMAR Glider program,Glider program operated by GEOMAR. Regular cooperation with Cape Verde Oceanographic institute.
 germanAODnetwork,\WIGOS\GAW\GAW Other elements\German AOD network,German AOD network,German Aerosol Optical Depth Network
+GERMANYDB,\Co-sponsored\GOOS\GDA\GERMANYDB,GERMANY DB,Drifting buoys by Germany
 germanyMB,\Co-sponsored\GOOS\DBCP\GERMANY MB,GERMANY MB,KIEL GEK BUOY
 GINA,\Co-sponsored\GOOS\OceanGliders\Glider In The Agulhas,Glider In The Agulhas,Glider program operated by CSIR in South Africa along the Agulhas current
 GLOSCAL,\Co-sponsored\GOOS\DBCP\GLOSCAL,GLOSCAL,"GLOSCAL is a French Project sponsored by ESA, which aims to calibrate and validate sea surface salinity (SSS) measurements carried out by satellite (e.g. SMOS and Aquarius)."
@@ -310,11 +369,13 @@ GLOSSVN,\Co-sponsored\GOOS\Tide Gauges\GLOSSVN,GLOSS VN,Global Sea Level Observi
 GLOSSVU,\Co-sponsored\GOOS\Tide Gauges\GLOSSVU,GLOSS VU,Global Sea Level Observing System Tide Gauges - Vanuatu
 GLOSSYE,\Co-sponsored\GOOS\Tide Gauges\GLOSSYE,GLOSS YE,Global Sea Level Observing System Tide Gauges - Yemen
 GLOSSZA,\Co-sponsored\GOOS\Tide Gauges\GLOSSZA,GLOSS ZA,Global Sea Level Observing System Tide Gauges - South Africa
+GMOGGliders,\Co-sponsored\GOOS\OceanGliders\GMOGGliders,GMOG program Mexico,Glider program operated by the Group of Monitoring the Ocean with gliders (GMOG)
 GNSSradioOccultation,\WIGOS\GOS\GOS Other elements\GNSS radio-occultation system,GNSS radio-occultation system,NA
 GOMIX,\Co-sponsored\GOOS\OceanGliders\GOMIX,GOMIX,GOMIX glider program lead by University of Texas
 GOMOGlider,\Co-sponsored\GOOS\OceanGliders\Global Ocean Monitoring and Observing Program - Glider,Global Ocean Monitoring and Observing Program - Glider,GOMO provide and support high quality global ocean observations and research to improve our scientific understanding and inform society about the ocean's role in environmental change. GOMO glider is the glider component of GOMO.
 GOSGeneral,\WIGOS\GOS\GOS Surface networks\GOS General,GOS General,No affiliation to other GOS Surface networks
 GOship,\Co-sponsored\GOOS\SOT\GO-SHIP,GO-SHIP,Global Ocean Ship-Based Hydrographic Investigations Programme
+GOVNLMB,\Co-sponsored\GOOS\MBN\GOVNLMB,GOV-NL MB,Buoy program for the Government of Newfoundland and Labrador (GOV NL)
 GreatLakeGlider,\Co-sponsored\GOOS\OceanGliders\Great Lakes Observing System Glider Program,Great Lakes Observing System Glider Program,Great Lakes Observing System Glider Program
 greeceMB,\Co-sponsored\GOOS\DBCP\GREECE MB,GREECE MB,Moored buoys in the Greek Poseiden Network
 GRUAN,\Co-sponsored\GCOS\GRUAN,GRUAN,GCOS Reference Upper-Air Network
@@ -336,25 +397,35 @@ IABPUW,\Co-sponsored\GOOS\DBCP\IABP-UW,IABP-UW,Intl Arctic Buoy Program (IABP) U
 IAGOS,\WIGOS\GAW\GAW Contributing networks\IAGOS,IAGOS,In-service Aircraft for a Global Observing System
 IBPIO,\Co-sponsored\GOOS\DBCP\IBPIO,IBPIO,International Buoy Programme for the Indian Ocean (IBPIO)
 ICOS,\WIGOS\GAW\GAW Contributing networks\ICOS,ICOS,"Integrated Carbon Observation System, www.icos-cp.eu"
+IEOCSICGlider,\Co-sponsored\GOOS\OceanGliders\IEOCSICGlider,IEO – CSIC glider program,Glider program operated by IEO CSIC
+IFREMERDB,\Co-sponsored\GOOS\GDA\IFREMERDB,IFREMER DB,"Drifters by Ifremer, France"
 ILBD,\Co-sponsored\GOOS\DBCP\IL-DB,IL-DB,Drifting buoy by Israel
 ILMB,\Co-sponsored\GOOS\DBCP\IL-MB,IL-MB,Moored buoys by Israel
 IMARPEglider,\Co-sponsored\GOOS\OceanGliders\IMARPEglider,IMARPE Glider Program,IMARPE (Instituto del Mar del Perœ) glider program
 IMOSCoastalWB,\Co-sponsored\GOOS\DBCP\IMOSCoastalWB,IMOS coastal wave buoys,Australia Integrated Marine Observing System (IMOS) moored wave buoys
 IMOSGlider,\Co-sponsored\GOOS\OceanGliders\Integrated Marine Observing System - Glider,Integrated Marine Observing System - Glider,The Ocean Gliders facility operates a fleet of autonomous underwater ocean gliders that undertake measurements from shelf and boundary currents in Australian waters.
 IMPROVE,\WIGOS\GAW\GAW Contributing networks\IMPROVE,IMPROVE,IMPROVE Optical Aerosol
+IMRGlider,\Co-sponsored\GOOS\OceanGliders\IMRGlider,IMR glider program,Glider program operated by IMR
 INCOISTSU,\Co-sponsored\GOOS\DBCP\INCOIS-TSU,INCOIS-TSU,Indian National Centre for Ocean Information Services Tsunameter buoys
 INDAAF,\WIGOS\GAW\GAW Contributing networks\INDAAF,INDAAF,"International Network to study Deposition and Atmospheric composition in Africa, https://indaaf.obs-mip.fr/"
+IndiaINCOISDB,\Co-sponsored\GOOS\GDA\IndiaINCOISDB,INDIA INCOIS DB,Collection of drifter data by Indian National Centre for Ocean Information Services
+IndiaINCOISMB,\Co-sponsored\GOOS\MBN\IndiaINCOISMB,INDIA INCOIS MB,Indian National Centre for Ocean Information Services moored buoy program
 INDIANIO,\Co-sponsored\GOOS\DBCP\INDIA NIO,INDIA NIO,Collection of METOCEAN data in India Ocean
 indiaNIOT,\Co-sponsored\GOOS\DBCP\INDIA-NIOT,INDIA-NIOT,Indian Ocean Observing Program
 indiaNIOTSU,\Co-sponsored\GOOS\DBCP\INDIA NIO-TSU,INDIA NIO-TSU,NIO Tsunameter buoys
+IndonesiaMB,\Co-sponsored\GOOS\MBN\IndonesiaMB,INDONESIA MB,Indonesian contribution to Moored Buoy Network (MBN)
+InkfishGlider,\Co-sponsored\GOOS\OceanGliders\InkfishGlider,Inkfish glider program,The Inkfish Glider Programme supports vessel-based observations globally in shelf seas and the deep ocean with a focus on ocean-climate dynamics and biophysical processes that regulate ecosystem health
 INOCARTSU,\Co-sponsored\GOOS\DBCP\INOCAR-TSU,INOCAR-TSU,Instituto Oceanografico de la Armada Tsunameter buoys
 INTAROSGlider,\Co-sponsored\GOOS\OceanGliders\INTAROS french glider program,INTAROS french glider program,Glider deployment run by CNRS in the Fram Strait during INTAROS project
+IOCASMB,\Co-sponsored\GOOS\MBN\IOCASMB,IOCAS MB,"Institute of Oceanology, Chinese Academy of Sciences (IOCAS) Moored Buoys"
 IPABUS,\Co-sponsored\GOOS\DBCP\IPAB-US,IPABUS,International Programme for Antarctic Buoys - US
 irishGlider,\Co-sponsored\GOOS\OceanGliders\Irish sustained glider deployment,Irish sustained glider deployment,Irish deployment on sustained endurance line
 ISMARGlider,\Co-sponsored\GOOS\OceanGliders\CNR Ismar Glider Program,CNR Ismar Glider Program,Glider program operated by CNR ISMAR including repeated section between Sardinia and Balearic Island
 IsraelGlider,\Co-sponsored\GOOS\OceanGliders\Israeli National Monitoring,Israeli National Monitoring,3 SeaExplorer gliders purchased and operated under consortium agreement between the four institutes.
 italyDB,\Co-sponsored\GOOS\DBCP\ITALY DB,ITALY DB,Italian Drifting Buoys (EXPARGOS)
+ItalyMB,\Co-sponsored\GOOS\MBN\ItalyMB,ITALY MB,Italian Moored Buoys
 italyOGS,\Co-sponsored\GOOS\DBCP\ITALY-OGS,ITALY-OGS,NA
+ITINERIS,\Co-sponsored\GOOS\Argo\ITINERIS,ITINERIS,Italian Argo program led by the national conseil of research
 ITPdamocles,\Co-sponsored\GOOS\Argo\ITP-DAMOCLES,ITP-DAMOCLES,NA
 ITPWHOI,\Co-sponsored\GOOS\Argo\ITP-WHOI,ITP-WHOI,NA
 JAMSTECDB,\Co-sponsored\GOOS\DBCP\JAMSTEC-DB,JAMSTECDB,Japan Agency for Marine-Earth Science and Technology Drifting Buoy
@@ -363,6 +434,7 @@ JMADB,\Co-sponsored\GOOS\DBCP\JMA DB,JMA DB,JMA Drifting Buoy
 JMATSU,\Co-sponsored\GOOS\DBCP\JMA-TSU,JMA-TSU,JMA Tsunameter buoys
 KIOSTGlider,\Co-sponsored\GOOS\OceanGliders\KIOST glider program,KIOST glider program,Glider program operated by KIOST. Storm tracking applications.
 KMAMB,\Co-sponsored\GOOS\DBCP\KMA MB,KMA MB,Korea Meteorological Department Moored Buoy programme
+KoreaDB,\Co-sponsored\GOOS\GDA\KoreaDB,KOREA DB,Korea Meteorological Administration Global Drifter Array (GDA)
 KUDB,\Co-sponsored\GOOS\DBCP\KUDB,KU DB,"Drifting Buoys operated by Disaster Prevention Research Institute, Kyoto University (DPRI, KU)"
 KUGON,\Co-sponsored\GOOS\OceanGliders\Korea Underwater Glider Observing Network,Korea Underwater Glider Observing Network,Korea Underwater Glider Observing Network
 LALINET,\WIGOS\GAW\GAW Contributing networks\LALINET,LALINET,LALINET Latin America Lidar Network
@@ -386,7 +458,9 @@ MOCCAGER,\Co-sponsored\GOOS\Argo\MOCCA-GER,MOCCA-GER,Monitoring the Oceans and C
 MOCCAIT,\Co-sponsored\GOOS\Argo\MOCCA-IT,MOCCA-IT,Monitoring the Oceans and Climate Change with Argo - Italy
 MOCCANETH,\Co-sponsored\GOOS\Argo\MOCCA-NETH,MOCCA-NETH,Monitoring the Oceans and Climate Change with Argo - Netherlands
 MOCCAPOL,\Co-sponsored\GOOS\Argo\MOCCA-POL,MOCCA-POL,Monitoring the Oceans and Climate Change with Argo - Poland
+MONIZEEGlider,\Co-sponsored\GOOS\OceanGliders\MONIZEEGlider,MONIZEE Gliders program,Glider program managed by Instituto Hidrografico under MONIZEE program (Integrated environmental MONItoring system for the Portuguese EEZ)
 MOOSEnvironment,\Co-sponsored\GOOS\OceanGliders\Mediterranean Ocean Observing System for the Environment,Mediterranean Ocean Observing System for the Environment,Mediterranean Ocean Observing System for the Environment
+MoteMarineLaboratoryGlider,\Co-sponsored\GOOS\OceanGliders\MoteMarineLaboratoryGlider,Mote Marine Laboratory glider program,"Glider program operated by Mote Marine Laboratory, Inc."
 MPLNET,\WIGOS\GAW\GAW Contributing networks\MPLNET,MPLNET,Micro-Pulse Lidar Network
 MUNGlider,\Co-sponsored\GOOS\OceanGliders\Memorial University of Newfoundland Glider program,Memorial University of Newfoundland Glider program,Glider operation leaded by MUN
 NADP,\WIGOS\GAW\GAW Contributing networks\NADP,NADP,National Atmospheric Deposition Program
@@ -406,13 +480,16 @@ NDBCMB,\Co-sponsored\GOOS\DBCP\NDBC-MB,NDBC-MB,NA
 NDBCMBARI,\Co-sponsored\GOOS\DBCP\NDBC-MBARI,NDBC-MBARI,NA
 NDBCNASA,\Co-sponsored\GOOS\DBCP\NDBC-NASA,NDBC-NASA,NA
 NDBCNOAANWS,\Co-sponsored\GOOS\DBCP\NDBC-NOAA-NWS,NDBC-NOAA-NWS,NA
+NDBCSLSDC,\Co-sponsored\GOOS\MBN\NDBCSLSDC,NDBC-SLSDC,"Buoys by Saint Lawrence Seaway Development Corporation, USA"
 NDBCTABS,\Co-sponsored\GOOS\DBCP\NDBC-TABS,NDBC-TABS,NA
 NDBCTSU,\Co-sponsored\GOOS\DBCP\NDBC-TSU,NDBC-TSU,NDBC Tsunameter buoys
+NDBCUNF,\Co-sponsored\GOOS\MBN\NDBCUNF,NDBC-UNF,"Buoys by University of North Florida, USA"
 NDBCUSCG,\Co-sponsored\GOOS\DBCP\NDBC-USCG,NDBC-USCG,NA
 NDWCTSU,\Co-sponsored\GOOS\DBCP\NDWC-TSU,NDWC-TSU,National Disaster Warning Center Tsunameter buoys
 NERACOOSMB,\Co-sponsored\GOOS\DBCP\NERACOOS-MB,NERACOOS-MB,"Owned and maintained by Woods Hole Group/NERACOOS, Data provided by Scripps Institution of Oceanography"
 NewZealandDB,\Co-sponsored\GOOS\DBCP\NEW ZEALAND DB,NEW ZEALAND DB,NA
 NICIABP,\Co-sponsored\GOOS\DBCP\NIC-IABP,NIC-IABP,NA
+NIOTTSU,\Co-sponsored\GOOS\TSU\NIOTTSU,NIOT-TSU,"Tsunameter buoys, National Institute of Ocean Technology"
 NIWAGlider,\Co-sponsored\GOOS\OceanGliders\NIWA Glider Program,NIWA Glider Program,Glider program operated by NIWA is New Zealand.
 NOAACBIBS,\Co-sponsored\GOOS\DBCP\NOAA-CBIBS,NOAA-CBIBS,"The National Oceanic and Atmospheric Administration's (NOAA) Chesapeake Bay Interpretive Buoy System (CBIBS) is a network of observing platforms (buoys) that collect meteorological, oceanographic, and water-quality data and relay that information using wireless technology to a variety of users."
 NOAAGML,\WIGOS\GAW\GAW Other elements\NOAA-GML,NOAA-GML,NOAA Global Monitoring Laboratory
@@ -420,11 +497,21 @@ NOAAOAPglider,\Co-sponsored\GOOS\OceanGliders\NOAAOAPglider,NOAA Ocean Acidifica
 NOCLGlider,\Co-sponsored\GOOS\OceanGliders\NOC Liverpool Glider Program,NOC Liverpool Glider Program,NOC Liverpool Glider Program covers the glider deployments lead by NOC_L that are not part of a sustained program.
 nonAffiliated,\Non-affiliated,Non-affiliated,Observing elements that are not affiliated with WIGOS or any of the co-sponsored programs
 NorEMSOGlider,\Co-sponsored\GOOS\OceanGliders\NorGlider - NorEMSO,NorGlider - NorEMSO,Norwegian Glider program around EMSO sites
+Norway3RD,\Co-sponsored\GOOS\MBN\Norway3RD,NORWAY-3RD,Third party Norwegian buoys
 NorwayGlider,\Co-sponsored\GOOS\OceanGliders\NorGliders - other,NorGliders - other,"Norwegian national facility for ocean gliders (NorGliders) is running glider missions along repeated section in outstanding sites of interest are the Svinøy Section, the Lofoten Basin of the Norwegian Sea, the Mohn ridge, as well as the Iceland and Greenland Seas."
 NorwayIMR,\Co-sponsored\GOOS\DBCP\NORWAY-IMR,NORWAY-IMR,Institute of Marine Research Drifting Buoy Program
 NWSNDBCMB,\Co-sponsored\GOOS\DBCP\NWS-NDBC-MB,NWS-NDBC-MB,NWS NDBC Moored buoy
 NWSNDBCWB,\Co-sponsored\GOOS\DBCP\NWS-NDBC-WB,NWS-NDBC-WB,NWS NDBC Wave buoy
 NZTSU,\Co-sponsored\GOOS\DBCP\NZ-TSU,NZ-TSU,GNS Science is a New Zealand Crown Research Institute
+OceanTraXAOML,\Co-sponsored\GOOS\OceanTraX\OceanTraXAOML,OceanTraX-AOML,US governmental XBT program
+OceanTraxBrazil,\Co-sponsored\GOOS\OceanTraX\OceanTraxBrazil,OceanTrax-Brazil,Brazilian XBT program
+OceanTraXCSIRO,\Co-sponsored\GOOS\OceanTraX\OceanTraXCSIRO,OceanTraX-CSIRO,Commonwealth Scientific and Industrial Research Organisation (CSIRO) XBT program
+OceanTraXFrance,\Co-sponsored\GOOS\OceanTraX\OceanTraXFrance,OceanTraX-France,French XBT program
+OceanTraXIndia,\Co-sponsored\GOOS\OceanTraX\OceanTraXIndia,OceanTraX-India,Indian XBT program
+OceanTraXItalyMed,\Co-sponsored\GOOS\OceanTraX\OceanTraXItalyMed,OceanTrax-Italy-Med,Italian XBT program in the Mediterranean Sea
+OceanTraxItalyPolar,\Co-sponsored\GOOS\OceanTraX\OceanTraxItalyPolar,OceanTrax-Italy-polar,Italian XBT program to Antarctica
+OceanTraXSA,\Co-sponsored\GOOS\OceanTraX\OceanTraXSA,OceanTraX-SA,South African XBT program
+OceanTraXSIO,\Co-sponsored\GOOS\OceanTraX\OceanTraXSIO,OceanTraX-SIO,US academic XBT program
 ODYSSEAGlider,\Co-sponsored\GOOS\OceanGliders\ODYSSEA H2020 Glider program,ODYSSEA H2020 Glider program,"ODYSSEA developed, operate and demonstrate an interoperable and cost-effective platform that fully integrates networks of observing and forecasting systems across the Mediterranean basin, addressing both the open sea and the coastal zone. ODYSSEA program started in 2018 and finished in 2021."
 OGSGlider,\Co-sponsored\GOOS\OceanGliders\OGS glider program,OGS glider program,Istituto Nazionale di Oceanografia e di Geofisica Sperimentale glider program
 OOICGSNGlider,\Co-sponsored\GOOS\OceanGliders\OOI - Coastal and Global Scale Nodes,OOI - Coastal and Global Scale Nodes,"The Ocean Observatories Initiative is funded by the National Science Foundation and is managed and coordinated by the OOI Program Management Office (PMO) at the Woods Hole Oceanographic Institution (WHOI) in Woods Hole, MA."
@@ -480,12 +567,15 @@ OSNOAA-PMEL,\Co-sponsored\GOOS\OceanSITES\OS-NOAA/PMEL,OS-NOAA/PMEL,NA
 OSNOC,\Co-sponsored\GOOS\OceanSITES\OS-NOC,OS-NOC,NA
 OSOCEANOR,\Co-sponsored\GOOS\OceanSITES\OS-OCEANOR,OS-OCEANOR,"Moorings operated by OCEANOR, Greece"
 OSOGS,\Co-sponsored\GOOS\OceanSITES\OS-OGS,OS-OGS,NA
+OSOOICGSN,\Co-sponsored\GOOS\OceanSITES\OSOOICGSN,OS-OOI-CGSN,OceanSITES contribution to Ocean Observatories Initiative (OOI) - Coastal and Global Scale Nodes
+OSOUC,\Co-sponsored\GOOS\OceanSITES\OSOUC,OS-OUC,Long time series mooring by Ocean University of China
 OSSAM,\Co-sponsored\GOOS\OceanSITES\OS-SAM,OS-SAM,Southwest Atlantic MOC
 OSSAMSDML,\Co-sponsored\GOOS\OceanSITES\OS-SAMS_DML,OS-SAMS_DML,"Moorings operated by SAMS, UK"
 OSSIO,\Co-sponsored\GOOS\OceanSITES\OS-SIO,OS-SIO,NA
 OSSNU,\Co-sponsored\GOOS\OceanSITES\OS-SNU,OS-SNU,NA
 OSSOA,\Co-sponsored\GOOS\OceanSITES\OS-SOA,OS-SOA,NA
 OSUDB,\Co-sponsored\GOOS\DBCP\OSUDB,OSU DB,"Ice buoys operated by Oregon State University, USA, contributing to the International Arctic Buoy Progrmme."
+OSUMACSIC,\Co-sponsored\GOOS\OceanSITES\OSUMACSIC,OS-UMA_CSIC,"Long time series moorings operated by University of Malaga and Spanish National Research Council, Spain"
 OSUNhawaiiManoa,\Co-sponsored\GOOS\OceanSITES\OS-UN_HAWAII_MANOA,OS-UN_HAWAII_MANOA,NA
 OSUNmiami,\Co-sponsored\GOOS\OceanSITES\OS-UN_MIAMI,OS-UN_MIAMI,NA
 OSUSP,\Co-sponsored\GOOS\OceanSITES\OS-USP,OS-USP,NA
@@ -493,7 +583,9 @@ OSUTokyo,\Co-sponsored\GOOS\OceanSITES\OS-UTokyo,OS-UTokyo,Cabled sites operated
 OSUW,\Co-sponsored\GOOS\OceanSITES\OS-UW,OS-UW,NA
 OSWHOI,\Co-sponsored\GOOS\OceanSITES\OS-WHOI,OS-WHOI,NA
 OSWHOI-SIO-OSU,\Co-sponsored\GOOS\OceanSITES\OS-WHOI/SIO/OSU,OS-WHOI/SIO/OSU,NA
+OTNGlider,\Co-sponsored\GOOS\OceanGliders\OTNGlider,Ocean Tracking Network glider program,"The Ocean Tracking Network (OTN) is a global aquatic research, data management and partnership platform headquartered at Dalhousie University in Halifax, Nova Scotia, Canada."
 OVENSGlider,\Co-sponsored\GOOS\OceanGliders\NorGliders - OVENS,NorGliders - OVENS,OVENS glider program operated by UiB
+PacificIslandsOceanObservingSystemGlider,\Co-sponsored\GOOS\OceanGliders\PacificIslandsOceanObservingSystemGlider,Pacific Islands Ocean Observing System - glider program,US IOOS glider program in the Pacific
 pacIOOS,\Co-sponsored\GOOS\DBCP\PACIOOS,PACIOOS,Pacific Islands Ocean Observing System Stations
 peruMB,\Co-sponsored\GOOS\DBCP\Peru-MB,Peru-MB,Moored Buoys deployed by SENAMHI-Peru
 petrobras,\Co-sponsored\GOOS\DBCP\PETROBRAS,PETROBRAS,NA
@@ -510,6 +602,7 @@ RBON,\WIGOS\GOS\GOS Surface networks\RBON,RBON,Regional Basic Observing Network
 REFINE,\Co-sponsored\GOOS\Argo\REFINE,REFINE,Robots Explore plankton-driven Fluxes in the marine twIlight zoNE - Argo
 RUCOOLColResGlider,\Co-sponsored\GOOS\OceanGliders\RUCOOL - Collaborative Research,RUCOOL - Collaborative Reasearch,"This project integrated a deep rated version of the Ion Sensitive Field Effect Transistor (ISFET)-based pH sensor, the Deep ISFET pH, into a Slocum Webb G2 glider."
 RUCOOLGlider,\Co-sponsored\GOOS\OceanGliders\Rutgers Center for Ocean Observing Leadership Glider Program,Rutgers Center for Ocean Observing Leadership Glider Program,The Rutgers University Center for Ocean Observing Leadership (RUCOOL) Glider program.
+SAEONMB,\Co-sponsored\GOOS\MBN\SAEONMB,SAEON MB,Moored buoys operated by South African Environmental Observation Network (SAEON)
 saildrone,\Co-sponsored\GOOS\DBCP\SAILDRONE,SAILDRONE,Autonomous Surface Vehicles deployed by NOAA as pilot
 SASDB,\Co-sponsored\GOOS\DBCP\SAS-DB,SAS-DB,Voluntary buoys deployed by Sailing for Science
 SAWSDB,\Co-sponsored\GOOS\DBCP\SAWS DB,SAWS DB,South African Weather Service Drifting Buoys programme
@@ -517,9 +610,11 @@ SBUMB,\Co-sponsored\GOOS\DBCP\SBU-MB,SBU-MB,Owned and maintained by Stony Brook 
 SCALE,\Co-sponsored\GOOS\OceanGliders\SCALE glider program,SCALE glider program,Glider program operated by CSIR in the Antarctic/Southern Atlantic.
 scripps,\Co-sponsored\GOOS\DBCP\SCRIPPS,SCRIPPS,NA
 ScrippsGlider,\Co-sponsored\GOOS\OceanGliders\Scripps Glider Program,Scripps Glider Program,The Scripps Glider Program is part of the Southern California Coastal Ocean Observing System (SCCOOS) is one of eleven regions that contributes to the national U.S. Integrated Ocean Observing System (IOOS).
+SEAMB,\Co-sponsored\GOOS\MBN\SEAMB,SEA MB,Slovenia Environmental Agency
 SHADOZ,\WIGOS\GAW\GAW Other elements\SHADOZ,SHADOZ,Southern Hemisphere ADditional Ozonesondes
 shell,\Co-sponsored\GOOS\DBCP\SHELL,SHELL,SHELL Beaufort sea ice movement
 shoaTSU,\Co-sponsored\GOOS\DBCP\SHOA-TSU,SHOA-TSU,Chilean Navy Hydrographic And Oceanographic Service Tsunameter buoys
+SHOMDB,\Co-sponsored\GOOS\GDA\SHOMDB,SHOM DB,French Naval Hydrographic and Oceanographic Service drifters
 sibRad,\WIGOS\GAW\GAW Other elements\SibRad,SibRad,SibRad
 SIODB,\Co-sponsored\GOOS\DBCP\SIO-DB,SIO-DB,Scripps Institution of Oceanography Drifter Buoy
 SIOSGlider,\Co-sponsored\GOOS\OceanGliders\NorGliders - SIOS,NorGliders - SIOS,SIOS glider program operated by UiB
@@ -528,6 +623,7 @@ skynet,\WIGOS\GAW\GAW Other elements\SKYNET,SKYNET,Aerosol-cloud-radiation inter
 SOCIBDB,\Co-sponsored\GOOS\DBCP\SOCIBDB,SOCIB-DB,"Balearic Islands Coastal Observing and Forecasting System contribution to the Global Drifter Array"
 SOCIBGDP,\Co-sponsored\GOOS\DBCP\SOCIBGDP,SOCIB-GDP,"Barometer upgraded drifting buoys managed by the Balearic Islands Coastal Observing and Forecasting System (SOCIB), Spain, supported by GDP/NOAA"
 SOCIBGlider,\Co-sponsored\GOOS\OceanGliders\Balearic Islands Observatory,Balearic Islands Observatory,"SOCIB operational program is, covering the Eivissa channel (6 transects) and Mallorca channel (1 transect) from APR to MAY 2019, sampling physical and biogeochemical parameters (CTD, fluorescence and turbidity, and oxygen)."
+SOCIBMB,\Co-sponsored\GOOS\MBN\SOCIBMB,SOCIB MB,Moored Buoys managed by Balearic Islands Coastal Observing and Forecasting System (SOCIB)
 soclim,\Co-sponsored\GOOS\Argo\SOCLIM,SOCLIM,Southern Ocean Climate: Field studies with innovative tools
 SOOP,\Co-sponsored\GOOS\SOT\SOOP,SOOP,Ship Of Opportunity Programme
 SOOPAOMLTSG,\Co-sponsored\GOOS\SOT\SOOPAOMLTSG,SOOP-AOML-TSG,AOML managed TSG systems
@@ -543,8 +639,12 @@ SOOPIRDXBT,\Co-sponsored\GOOS\SOT\ASAP\SOOP-IRD-XBT,SOOP-IRD-XBT,XBT program fro
 SOSCEX,\Co-sponsored\GOOS\OceanGliders\SOSCEx glider program,SOSCEx glider program,The Southern Ocean Seasonal Cycle Experiment glider program.
 SpainIEOMB,\Co-sponsored\GOOS\DBCP\SPAIN-IEO-MB,SPAIN-IEO-MB,Moored Buoys Managed by Spanish Institute of Oceanography of the Ministry of Science and Technology
 spainPDEMB,\Co-sponsored\GOOS\DBCP\SPAIN-PDE MB,SPAIN-PDE MB,Puertos del EStado Spain Moored buoy
+SPCWB,\Co-sponsored\GOOS\MBN\SPCWB,SPC-WB,The Pacific Community Moored  Wave Buoy program
+StationM,\Co-sponsored\GOOS\OceanSITES\StationM,Station M,"Moorings at Station M in the Norwegian Sea, operated by Norwegian Research Centre (NORCE) and University of Bergen, Norway"
 StonyBrookGlider,\Co-sponsored\GOOS\OceanGliders\Stony Brook Glider Program,Stony Brook Glider Program,SoMas Glider Program is part of the CARICOOS program
 stratus,\Co-sponsored\GOOS\DBCP\STRATUS,STRATUS,Woodshole IO OceanSITES
+StudentSeagliderCentreGlider,\Co-sponsored\GOOS\OceanGliders\StudentSeagliderCentreGlider,Student Seaglider Centre ,The Student Seaglider Center makes these underwater autonomous vehicles available for student research and to share the work of lab members with the broader student population. 
+SwedenMB,\Co-sponsored\GOOS\MBN\SwedenMB,Sweden MB,"Moored buoys by Swedish Meteorological and Hydrological Institute (SMHI), Sweden"
 TAMDAR,\WIGOS\GOS\GOS Other elements\ABOS\TAMDAR,TAMDAR,"Tropospheric Aircraft Meteorological Data Relay (Commercial/Panasonic). Not currently open to GTS, contract with Panasonic and airline and/or NMHS"
 TAMUMB,\Co-sponsored\GOOS\DBCP\TAMU-MB,TAMU-MB,"Developed and maintained by Texas A&M University, Funding provided by the Texas General Land Office's Oil Spill Prevention & Response Program"
 taoAtlas,\Co-sponsored\GOOS\DBCP\TAO ATLAS,TAO ATLAS,TAO Array of ATLAS buoys in the Equatorial Ocean
@@ -553,39 +653,60 @@ taoPirataUS,\Co-sponsored\GOOS\DBCP\TAO PIRATA US,TAO PIRATA US,NA
 taoRamaUSindia,\Co-sponsored\GOOS\DBCP\TAO RAMA US-INDIA,TAO RAMA US-INDIA,Research Moored Array for African-Asian-Australian Monsoon Analysis and Prediction
 taoTriton,\Co-sponsored\GOOS\DBCP\TAO TRITON,TAO TRITON,Triton buoy network
 TCCON,\WIGOS\GAW\GAW Contributing networks\TCCON,TCCON,Total Carbon Column Observing Network
+TeledyneWebbGlider,\Co-sponsored\GOOS\OceanGliders\TeledyneWebbGlider,Teledyne Webb Glider Program,Teledyne Webb Research designs and manufactures scientific instruments for oceanographic research and monitoring with a focus on extended observations over both time and space.
 texasUniversityGlider,\Co-sponsored\GOOS\OceanGliders\Texas University Glider Program,Texas University Glider Program,Texas University Glider Program is part of GCOOS Regional Alliance. Gulf of Mexico regional component of the U.S. Integrated Ocean Observing System (IOOS).
 TGGM,\Co-sponsored\GOOS\Tide Gauges\TGGM,TG GM,Tide gauges in Gambia
 TTUGlider,\Co-sponsored\GOOS\OceanGliders\Tallin University Glider Program,Tallin University Glider Program,Estonian Glider program operated by Tallin University of Technology.
 UBODB,\Co-sponsored\GOOS\DBCP\UBODB,UBO DB,Drifters funded by UBO (University of Western Brittany) and CNES.
 UConnecticutglider,\Co-sponsored\GOOS\OceanGliders\UConnecticutglider,University of Connectuct Glider Program,Glider observation program led by university of Connecticut
 UCSDscripps,\Co-sponsored\GOOS\DBCP\UCSD-SCRIPPS,UCSD-SCRIPPS,SIO/CICESE Sea of Cortez Drifters
+UDELAWAREDB,\Co-sponsored\GOOS\GDA\UDELAWAREDB,UDELAWARE DB,Iridium Buoys from University of Delaware
 Udelawareglider,\Co-sponsored\GOOS\OceanGliders\Udelawareglider,University of Delaware Glider Program,University of Delaware glider program with the operational support of the Rutgers university collab Ocean Observation Lab.
 UEAGlider,\Co-sponsored\GOOS\OceanGliders\University of East Anglia Glider Program,University of East Anglia Glider Program,Glider program operated by UEA. UEA operated all over the world in area of interest for their science.
 Ugotebordglider,\Co-sponsored\GOOS\OceanGliders\Ugotebordglider,University of Gšteborg Glider Program,University of Gšteborg Glider Program
+UKBASGlider,\Co-sponsored\GOOS\OceanGliders\UKBASGlider,UK BAS glider programme,The UK British Antarctic Survey glider programme
 UKjerseyMB,\Co-sponsored\GOOS\DBCP\UK-JERSEY MB,UK-JERSEY MB,NA
 UKMODB,\Co-sponsored\GOOS\DBCP\UK-MO DB,UK-MO DB,UK MetOffice Iridium Drifters
 UKMOfixed,\Co-sponsored\GOOS\DBCP\UK-MO FIXED,UK-MO FIXED,UK Metoffice Fixed station
+UKMOGlider,\Co-sponsored\GOOS\OceanGliders\UKMOGlider,UK Met Office Gliders program,UK Met Office glider program operated by Mars
 UKMOLV,\Co-sponsored\GOOS\DBCP\UK-MO LV,UK-MO LV,UK Metoffice Light Vessel
 UKMOMB,\Co-sponsored\GOOS\DBCP\UK-MO MB,UK-MO MB,United Kingdom Met Office Moored Buoys
+UKNOCGlider,\Co-sponsored\GOOS\OceanGliders\UKNOCGlider,UK NOC glider programme,"The UK National Oceanographic Center glider programme (regroups projects and old programmes like C-Streams, PELAgIO, AlterEco)"
+UKPMLGlider,\Co-sponsored\GOOS\OceanGliders\UKPMLGlider,UK PML glider programme ,The UK Plymouth Marine Laboratory glider programme 
+UKRoyalNavyGlider,\Co-sponsored\GOOS\OceanGliders\UKRoyalNavyGlider,UK Royal Navy glider programme,The UK Royal Navy glider programme
+UKSAMSGlider,\Co-sponsored\GOOS\OceanGliders\UKSAMSGlider,UK SAMS glider programme,The UK Scottish Association for Marine Science glider programme (regroups projects and old programmes like OSNAP)
+UKWaveNetMB,\Co-sponsored\GOOS\MBN\UKWaveNetMB,UK WaveNet MB,UK WaveNet
 Umaineglider,\Co-sponsored\GOOS\OceanGliders\Umaineglider,University of Main Glider Program,Glider program run by University of Main
 UMasGlider,\Co-sponsored\GOOS\OceanGliders\University of Massachusetts Dartmouth Glider Program,University of Massachussetts Dartmouth Glider Program,Program created for the deployment operated by the University of Massachusetts Dartmouth not registered under any other observation program.
 UNHMB,\Co-sponsored\GOOS\DBCP\UNH-MB,UNH-MB,"Owned and maintained by the University of New Hampshire, Moored Buoy"
+UniversityHamburgGlider,\Co-sponsored\GOOS\OceanGliders\UniversityHamburgGlider,University of Hamburg glider program,Glider program  operated by the University of Hamburg (IFM)
+UniversityHawaiiGlider,\Co-sponsored\GOOS\OceanGliders\UniversityHawaiiGlider,University of Hawaii glider program,"Glider program of the University of Hawaii, Manoa"
+UniversityLouisianaGlider,\Co-sponsored\GOOS\OceanGliders\UniversityLouisianaGlider,University of Louisiana glider program,glider program run by University of South Louisiana at La Fayette
+UniversityMiamiGlider,\Co-sponsored\GOOS\OceanGliders\UniversityMiamiGlider,University of Miami glider program,Glider operation operated by the University of Miami glider group
+UniversityRhodeIslandGlider,\Co-sponsored\GOOS\OceanGliders\UniversityRhodeIslandGlider,University of Rhode Island Graduate School of Oceanography Gliders,Glider Program of the University of Rhode Island Graduate School of Oceanography (USA)
+UniversitySouthAlabamaGlider,\Co-sponsored\GOOS\OceanGliders\UniversitySouthAlabamaGlider,University of South Alabama Glider program,Glider Program of the University of South Alabama (USA)
+UniversityVirginIslandsGlider,\Co-sponsored\GOOS\OceanGliders\UniversityVirginIslandsGlider,University of the Virgin Islands Glider Program,Glider program operated by the University of the Virgin Islands<br><br>
 UnivLasPalmasGlider,\Co-sponsored\GOOS\OceanGliders\Univ las Palmas glider program,Univ las Palmas glider program,Glider program of SITMA-ULPGC
 unknown,\unknown,unknown,The affiliation/programme is unknown.
 USACE,\Co-sponsored\GOOS\DBCP\USACE,USACE,"Owned and maintained by U.S. Army Corps of Engineers, data provided by Scripps Institution of Oceanography, WaveRider Buoy"
 USAMLRPGlider,\Co-sponsored\GOOS\OceanGliders\U.S. Antarctic Marine Living Resources Program,U.S. Antarctic Marine Living Resources Program,U.S. Antarctic Marine Living Resources glider program
 USCGDB,\Co-sponsored\GOOS\DBCP\US-CG DB,US-CG DB,USCG Drift Buoys
+USChileDART4G,\Co-sponsored\GOOS\TSU\USChileDART4G,US-Chile DART 4G,DART 4G tsunami buoys by US-Chile cooperation
 USEPAGLGlider,\Co-sponsored\GOOS\OceanGliders\US EPA Great Lakes National Program,US EPA Great Lakes National Program,US EPA Great Lakes National Glider Program.
 USFGlider,\Co-sponsored\GOOS\OceanGliders\University of South Florida Glider Program,University of South Florida Glider Program,USF Glider Program is part of SECOORA monitoring program
 USMGlider,\Co-sponsored\GOOS\OceanGliders\USM Glider Program,USM Glider Program,USM Glider Program is part of the Gulf of Mexico Coastal Ocean Observing System (GCOOS) is the Gulf of Mexico regional component of the U.S. Integrated Ocean Observing System (IOOS).
 UWAPLglider,\Co-sponsored\GOOS\OceanGliders\UWAPLglider,University of Washington Applied Physics Laboratory Glider Program,"Glider program supported by Integrative Observational Platforms Group, Applied Physics Laboratory, University of Washington"
+UWAWaveBuoys MB,\Co-sponsored\GOOS\MBN\UWAWaveBuoys MB,UWA wave buoys MB,Moored wave buoys operated by the University of Western Australia
 UWURIglider,\Co-sponsored\GOOS\OceanGliders\UWURIglider,UW-URI Glider Program,Glider program lead by UW in cooperation with University of Rhode Island.
 VIMGlider,\Co-sponsored\GOOS\OceanGliders\Virginia Institute of Marine Science Glider Program,Virginia Institute of Marine Science Glider Program,Glider deployment operated by VIMS with observation program.
+VLIZMRCGlider,\Co-sponsored\GOOS\OceanGliders\VLIZMRCGlider,VLIZ MRC glider program,Flanders Marine Institute owns and operates Marine Autonomous Systems for scientific research. 
 VOS3P,\Co-sponsored\GOOS\SOT\VOS\VOS-3P,VOS-3P,NA
 VOSAR,\Co-sponsored\GOOS\SOT\VOSAR,VOS-AR,Argentina's contribution to the Voluntary Observing Ships (VOS) program
 VOSAU,\Co-sponsored\GOOS\SOT\VOS\VOS-AU,VOS-AU,NA
 VOSCA,\Co-sponsored\GOOS\SOT\VOS\VOS-CA,VOS-CA,NA
 VOSCL,\Co-sponsored\GOOS\SOT\VOS\VOS-CL,VOS-CL,NA
+VOSCM,\Co-sponsored\GOOS\VOS\VOSCM,VOS-CM,Voluntary Observing Ships (VOS) program of Cameroon
+VOSCN,\Co-sponsored\GOOS\VOS\VOSCN,VOS-CN,Voluntary Observing Ships (VOS) program of China
 VOSCO,\Co-sponsored\GOOS\SOT\VOSCO,VOS-CO,Colombian contribution to the Voluntary Observing Ships (VOS) program
 VOSDE,\Co-sponsored\GOOS\SOT\VOS\VOS-DE,VOS-DE,NA
 VOSDK,\Co-sponsored\GOOS\SOT\VOS\VOS-DK,VOS-DK,Danish VOS program
@@ -595,6 +716,8 @@ VOSFR,\Co-sponsored\GOOS\SOT\VOS\VOS-FR,VOS-FR,NA
 VOSGB,\Co-sponsored\GOOS\SOT\VOS\VOS-GB,VOS-GB,NA
 VOSGR,\Co-sponsored\GOOS\SOT\VOS\VOS-GR,VOS-GR,NA
 VOSHK,\Co-sponsored\GOOS\SOT\VOS\VOS-HK,VOS-HK,NA
+VOSHR,\Co-sponsored\GOOS\VOS\VOSHR,VOS-HR,Croatian contribution to the Voluntary Observing Ships (VOS) program
+VOSID,\Co-sponsored\GOOS\VOS\VOSID,VOS Indonesia,Indonesian contribution to Voluntary Observing Ship (VOS) Scheme
 VOSIE,\Co-sponsored\GOOS\SOT\VOS\VOS-IE,VOS-IE,NA
 VOSIL,\Co-sponsored\GOOS\SOT\VOS\VOS-IL,VOS-IL,NA
 VOSIN,\Co-sponsored\GOOS\SOT\VOS\VOS-IN,VOS-IN,NA
@@ -608,12 +731,16 @@ VOSNL,\Co-sponsored\GOOS\SOT\VOS\VOS-NL,VOS-NL,NA
 VOSNO,\Co-sponsored\GOOS\SOT\VOS\VOS-NO,VOS-NO,NA
 VOSNZ,\Co-sponsored\GOOS\SOT\VOS\VOS-NZ,VOS-NZ,NA
 VOSPL,\Co-sponsored\GOOS\SOT\VOS\VOS-PL,VOS-PL,Polish VOS program
+VOSPT,\Co-sponsored\GOOS\VOS\VOSPT,VOS-PT,Voluntary Observing Ships (VOS) program of Portugal
 VOSRU,\Co-sponsored\GOOS\SOT\VOS\VOS-RU,VOS-RU,NA
+VOSSB,\Co-sponsored\GOOS\VOS\VOSSB,VOS-SB,Voluntary Observing Ships (VOS) program of Solomon Islands
 VOSSE,\Co-sponsored\GOOS\SOT\VOS\VOS-SE,VOS-SE,NA
+VOSSG,\Co-sponsored\GOOS\VOS\VOSSG,VOS-SG,Voluntary Observing Ships (VOS) program of Singapore 
 VOSSHIPMASK,\Co-sponsored\GOOS\SOT\VOS\VOS-SHIP-MASK,VOS-SHIP-MASK,"Program created for platforms transmitting under ""SHIP"" GTS identifier"
 VOSSRoCS,\Co-sponsored\GOOS\SOT\VOSSRoCS,VOS-SRoCS,Science Research on Commercial Ships - Voluntary Observing Ships (VOS)
 VOSTH,\Co-sponsored\GOOS\SOT\VOS\VOS-TH,VOS-TH,Thai VOS program
 VOSUS,\Co-sponsored\GOOS\SOT\VOS\VOS-US,VOS-US,NA
+VOSVU,\Co-sponsored\GOOS\VOS\VOSVU,VOS-VU,Voluntary Observing Ships (VOS) program of Vanuatu
 VOSZA,\Co-sponsored\GOOS\SOT\VOS\VOS-ZA,VOS-ZA,NA
 VOTOGlider,\Co-sponsored\GOOS\OceanGliders\VOTO: Ocean Knowledge glider program,VOTO: Ocean Knowledge glider program,Ocean Knowledge at Voice of the Ocean glider program
 WhaleGlider,\Co-sponsored\GOOS\OceanGliders\Whale Glider Program,Whale Glider Program,Whale Glider program in the Chukchi Sea.
@@ -621,3 +748,4 @@ WHOIGlider,\Co-sponsored\GOOS\OceanGliders\Woods Hole Spray glider Program,Woods
 WHYCOS,\WIGOS\WHOS\WHYCOS,WHYCOS,World Hydrological Cycle Observing System
 windProfiler,\WIGOS\GOS\GOS Other elements\Wind Profilers,Wind Profilers,Wind profilers for upper-air wind observations
 WRO,\WIGOS\GOS\GOS Other elements\WRO,WRO,GOS Weather Radar
+ZITON,\Co-sponsored\GOOS\VOS\ZITON,ZITON,"Third Party Voluntary Observing Ships (VOS) data program with Danish ZITON shipping company, with support from DWD"
